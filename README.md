@@ -23,6 +23,6 @@ I really try everything but my knowledge is poor.
 - https://smarpt.de
 - https://stefan-höhn.de
 
-#### I look after ***LUG*** Worms / Germany from 2016-2026
+#### I looked after ***LUG*** Worms / Germany from 2016-2026
 - https://wolust.de
 
