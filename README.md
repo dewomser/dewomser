@@ -3,8 +3,8 @@
 ### About me:
 I really try everything but my knowledge is poor.
 
-- 🔭 I’m currently working on my retirement
-- 🌱 I’m currently learning ... beerdrinking and more 
+- 🔭 I’m currently enjoy my retirement
+- 🌱 I’m currently learning ... good beerdrinking and more 
 - 👯 I’m looking to collaborate on ... smart things
 - 🤔 I’m looking for help with ... networking
 - 💬 Ask me about ... cool things
@@ -23,6 +23,6 @@ I really try everything but my knowledge is poor.
 - https://smarpt.de
 - https://stefan-höhn.de
 
-#### I look after ***LUG*** Worms / Germany
+#### I look after ***LUG*** Worms / Germany from 2016-2026
 - https://wolust.de
 
